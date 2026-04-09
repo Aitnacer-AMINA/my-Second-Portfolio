@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALEX DESIGNER — Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;700;800;900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="title" content="Amina | Full Stack Developer & Technical Consultant">
+<meta name="description" content="Portfolio of a Full Stack Developer specializing in .NET, SQL Server, and creative front-end development.">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aitnacer-amina.github.io/my-portfolio/">
+<meta property="og:title" content="Amina | Full Stack Developer">
+<meta property="og:description" content="Check out my latest web development projects and technical consulting services.">
+<meta property="og:image" content="assets/portfolio-preview.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,900;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">ALEX<span> DESIGN</span></div>
+  <ul class="nav-links">
+    <a href="#hero">main</a>
+    <a href="#about">about us</a>
+    <a href="#work">work</a>
+    <a href="#team">team</a>
+  </ul>
+  <div class="nav-icons">
+    <a class="nav-icon" href="#">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/></svg>
+    </a>
+    <a class="nav-icon" href="#">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    </a>
+    <button class="btn-nav">Contact</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="blob blob-hero-1"></div>
+  <div class="blob blob-hero-2"></div>
+  <div class="hero-inner">
+    <div class="hero-top">
+      <div class="hero-title-block">
+        <h1 class="hero-title">
+          alex<br>
+          <span class="pink">design</span><br>
+          studio
+        </h1>
+        <p style="font-size:0.8rem; color:var(--gray); margin-top:1.2rem; max-width:30ch; line-height:1.7; opacity:0; animation: fadeUp .9s .8s forwards;">We are a team of creative designers<br>helping brands grow visually.</p>
+     
+      </div>
+       <div class="hero-cta-wrap">
+        <div class="stat-card" style="background:rgba(255,255,255,0.06); min-width:180px; opacity:0; animation: fadeLeft .9s .65s forwards;">
+          <span class="stat-num">1.3k+</span>
+          <p class="stat-label">unique visuals created<br>for growing brands</p>
+        </div>
+        <div class="hero-tagline">
+          we turn<br>
+          <span class="pink">subscribers</span><br>
+          into clients
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:1rem; margin-top:2rem;">
+        <div class="stat-card">
+          <span class="stat-num">$60k+</span>
+          <p class="stat-label">design projects budget<br>managed every month</p>
+          
+          <div class="stat-arrow">→</div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="hero-bottom">
+      <a href="#contact" class="btn-pink">CONSULTATION</a>
+      
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<!-- <div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span>Brand Identity</span><span>Typography</span><span>Editorial Design</span>
+    <span>Visual Systems</span><span>Art Direction</span><span>Packaging</span>
+    <span>Motion Design</span><span>UI / UX</span><span>Illustration</span>
+    <span>Brand Identity</span><span>Typography</span><span>Editorial Design</span>
+    <span>Visual Systems</span><span>Art Direction</span><span>Packaging</span>
+    <span>Motion Design</span><span>UI / UX</span><span>Illustration</span>
+  </div>
+</div> -->
+
+<!-- ABOUT / SERVICES -->
+<section id="about">
+  <div class="blob blob-about" style="position:absolute;"></div>
+  <div class="sec-label reveal">ALEX DESIGN</div>
+  <h2 class="about-headline reveal">we are <span class="pink">next-gen</span><br>design studio</h2>
+  <div class="services-grid reveal">
+    <div class="srv-card active">
+      <div class="srv-num">01</div>
+      <h3 class="srv-title">Brand Identity</h3>
+      <p class="srv-desc">Complete brand systems including logo, color palette, typography, and usage guidelines for consistent visual presence.</p>
+    </div>
+    <div class="srv-card">
+      <div class="srv-num">02</div>
+      <h3 class="srv-title">Social Media Management</h3>
+      <p class="srv-desc">Content planning, posting, visuals, feed aesthetics, and community management across all platforms.</p>
+      <div class="srv-blob-pink"></div>
+    </div>
+    <div class="srv-card">
+      <div class="srv-num">03</div>
+      <h3 class="srv-title">Analytics &amp; Brand Growth</h3>
+      <p class="srv-desc">Monthly reports, performance metrics, competitor analysis, and growth strategy to maximize your reach.</p>
+    </div>
+    <div class="srv-card">
+      <div class="srv-num">04</div>
+      <h3 class="srv-title">Targeted Advertising</h3>
+      <p class="srv-desc">Facebook, Instagram, TikTok ads setup, audience targeting, A/B testing, and budget optimization for maximum ROI.</p>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <div class="blob blob-impact" style="position:absolute;"></div>
+  <div class="wm" style="top:0; right:-5%;">data</div>
+  <div class="impact-layout">
+    <div class="reveal-left">
+      <h2 class="impact-title">data that<br>proves<br><span class="pink">our impact</span></h2>
+      <div class="impact-tags">
+        <button class="tag">Brand Design</button>
+        <button class="tag">Content Creation</button>
+        <button class="tag active">Targeted Ads</button>
+        <button class="tag">Brand Growth</button>
+      </div>
+    </div>
+    <div class="impact-cards reveal-right">
+      <div class="imp-card">
+        <div class="imp-card-title">Our key results</div>
+        <div class="imp-metrics-row">
+          <div class="imp-row-item">
+            <div>
+              <div class="imp-row-val"><span class="pink">3x</span></div>
+              <div class="imp-row-desc">better conversion rates vs broad campaigns</div>
+            </div>
+          </div>
+          <div class="imp-row-item">
+            <div>
+              <div class="imp-row-val"><span class="pink">+65%</span></div>
+              <div class="imp-row-desc">ROI improvement</div>
+            </div>
+          </div>
+          <div class="imp-row-item">
+            <div>
+              <div class="imp-row-val">40%</div>
+              <div class="imp-row-desc">lower ad spend wastage</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="imp-card">
+        <div class="imp-card-title">Budget managed in 2024</div>
+        <p style="font-size:0.7rem; color:var(--gray); line-height:1.6; margin-bottom:1.5rem;">Budget strategically allocated to reach the target audience, boost brand awareness, and drive conversions.</p>
+        <div class="imp-big"><span class="pink">$613k</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES FOR -->
+<section id="services-for">
+  <div class="wm" style="bottom:0; left:-2%;">studio</div>
+  <div class="sf-layout">
+    <div class="reveal-left">
+      <div class="sec-label">ALEX DESIGN</div>
+      <h2 class="sf-title">who our<br>services</h2>
+      <p class="sf-sub">/ are the perfect<br>solution for</p>
+    </div>
+    <div class="sf-grid reveal-right">
+      <div class="sf-item">
+        <div class="sf-item-num">01</div>
+        <div class="sf-item-title">Small and Medium-Sized Businesses</div>
+      </div>
+      <div class="sf-item highlight">
+        <div class="sf-item-num">02</div>
+        <div class="sf-item-title">Educational &amp; Consulting Services</div>
+        <div class="sf-item-desc">High-level targeted advertising attracts students and clients seeking professional education or consulting, increasing sign-ups and inquiries.</div>
+        <div class="sf-blob"></div>
+      </div>
+      <div class="sf-item highlight" style="background:var(--pink);">
+        <div class="sf-item-num" style="color:rgba(255,255,255,.5);">03</div>
+        <div class="sf-item-title" style="color:white;">Marketing Agencies</div>
+        <div class="sf-blob"></div>
+      </div>
+      <div class="sf-item">
+        <div class="sf-item-num">04</div>
+        <div class="sf-item-title">E-commerce Stores</div>
+      </div>
+      <div class="sf-item">
+        <div class="sf-item-num">05</div>
+        <div class="sf-item-title">Corporate Clients</div>
+      </div>
+      <div class="sf-item">
+        <div class="sf-item-num">06</div>
+        <div class="sf-item-title">Startups</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK / CASES -->
+<section id="work">
+  <div class="wm" style="top:0; right:0;">work</div>
+  <div class="work-head reveal">
+    <div class="sec-label" style="justify-content:center;">ALEX DESIGN</div>
+    <h2 class="work-title">our <span class="pink">work</span><br>speaks for us</h2>
+  </div>
+  <div class="cases-slider reveal">
+    <div class="cases-track" id="casesTrack">
+      <div class="case-card reveal">
+        <div class="case-img ci-1">NOVA</div>
+        <div class="case-info">
+          <div class="case-tag">Brand Identity · 2024</div>
+          <div class="case-name">Nova Cosmetics</div>
+          <div class="case-desc">Complete visual identity overhaul — from logo system to packaging design for a luxury beauty brand.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-2">FLUX</div>
+        <div class="case-info">
+          <div class="case-tag">Digital Design · 2024</div>
+          <div class="case-name">Flux Technologies</div>
+          <div class="case-desc">Launched an Instagram presence from scratch — 5,000 followers in the first 3 weeks.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-3">VERD</div>
+        <div class="case-info">
+          <div class="case-tag">Editorial Design · 2023</div>
+          <div class="case-name">Verd Magazine</div>
+          <div class="case-desc">Art direction and layout design for a premium sustainability-focused print publication.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-4">BLZR</div>
+        <div class="case-info">
+          <div class="case-tag">Packaging · 2023</div>
+          <div class="case-name">Blazer Spirits</div>
+          <div class="case-desc">Packaging design and brand guidelines for an artisan spirits brand entering retail.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-5">AQUA</div>
+        <div class="case-info">
+          <div class="case-tag">UI / UX · 2023</div>
+          <div class="case-name">Aqua Health App</div>
+          <div class="case-desc">Full UI design for a health-tracking mobile app — from wireframes to polished UI kit.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-6">LMNT</div>
+        <div class="case-info">
+          <div class="case-tag">Motion Design · 2022</div>
+          <div class="case-name">Element Studios</div>
+          <div class="case-desc">Motion graphics package and animated intro/outro for a top-tier YouTube channel.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+        <div class="case-card reveal">
+        <div class="case-img ci-1">NOVA</div>
+        <div class="case-info">
+          <div class="case-tag">Brand Identity · 2024</div>
+          <div class="case-name">Nova Cosmetics</div>
+          <div class="case-desc">Complete visual identity overhaul — from logo system to packaging design for a luxury beauty brand.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-2">FLUX</div>
+        <div class="case-info">
+          <div class="case-tag">Digital Design · 2024</div>
+          <div class="case-name">Flux Technologies</div>
+          <div class="case-desc">Launched an Instagram presence from scratch — 5,000 followers in the first 3 weeks.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-3">VERD</div>
+        <div class="case-info">
+          <div class="case-tag">Editorial Design · 2023</div>
+          <div class="case-name">Verd Magazine</div>
+          <div class="case-desc">Art direction and layout design for a premium sustainability-focused print publication.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-4">BLZR</div>
+        <div class="case-info">
+          <div class="case-tag">Packaging · 2023</div>
+          <div class="case-name">Blazer Spirits</div>
+          <div class="case-desc">Packaging design and brand guidelines for an artisan spirits brand entering retail.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-5">AQUA</div>
+        <div class="case-info">
+          <div class="case-tag">UI / UX · 2023</div>
+          <div class="case-name">Aqua Health App</div>
+          <div class="case-desc">Full UI design for a health-tracking mobile app — from wireframes to polished UI kit.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-img ci-6">LMNT</div>
+        <div class="case-info">
+          <div class="case-tag">Motion Design · 2022</div>
+          <div class="case-name">Element Studios</div>
+          <div class="case-desc">Motion graphics package and animated intro/outro for a top-tier YouTube channel.</div>
+          <a href="#" class="case-cta">View case →</a>
+        </div>
+      </div>
+    </div>
+    <div class="slider-nav">
+      <button class="sl-btn" id="prevBtn">←</button>
+      <button class="sl-btn active" id="nextBtn">→</button>
+    </div>
+    <div class="slider-dots">
+      <div class="dot active"></div>
+    <div class="dot"></div>
+   
+ 
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="wm" style="bottom:0; right:0;">team</div>
+  <div class="team-head reveal">
+    <div class="sec-label">ALEX DESIGN</div>
+    <h2 class="team-title">the team behind<br><span class="pink">your success</span></h2>
+    <div class="team-nav">
+      <button class="sl-btn" id="teamPrev">←</button>
+      <button class="sl-btn active" id="teamNext">→</button>
+    </div>
+  </div>
+  <div class="team-track reveal" id="teamTrack">
+    <div class="member-card">
+      <div class="member-photo mp1">E</div>
+      <div class="member-info">
+        <div class="member-role">Brand Manager</div>
+        <div class="member-name">Emma Schneider</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo mp2">M</div>
+      <div class="member-info">
+        <div class="member-role">Graphic Designer</div>
+        <div class="member-name">Marek Kowalski</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo mp3">N</div>
+      <div class="member-info">
+        <div class="member-role">Content Creator</div>
+        <div class="member-name">Noah Jensen</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo mp4">S</div>
+      <div class="member-info">
+        <div class="member-role">SEO Specialist</div>
+        <div class="member-name">Sofia Novak</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo mp5">K</div>
+      <div class="member-info">
+        <div class="member-role">Sales Manager</div>
+        <div class="member-name">Kelly Brooks</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="blob blob-contact" style="position:absolute;"></div>
+  <div class="contact-inner">
+    <div class="contact-wm">contact us</div>
+    <h2 class="contact-title reveal">we'll be <span class="pink">happy</span><br>to assist you</h2>
+    <span class="contact-email reveal">alexdesign@gmail.com</span>
+    <div class="reveal">
+      <a href="mailto:alexdesign@gmail.com" class="btn-pink" style="margin-right:1rem;">CONSULTATION</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-logo">ALEX<span> DESIGN</span></div>
+    <div class="footer-socials">
+      <a class="nav-icon" href="#">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/></svg>
+      </a>
+      <a class="nav-icon" href="#">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+    </div>
+  </div>
+  <!-- <nav class="footer-nav">
+    <a href="#hero">main</a>
+    <a href="#about">about us</a>
+    <a href="#work">work</a>
+    <a href="#team">team</a>
+  </nav> -->
+  <div class="footer-copy">© 2025 Alex Design Studio<br>All rights reserved.</div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
